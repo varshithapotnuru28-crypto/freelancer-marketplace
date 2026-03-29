@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Place Bid</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff7e5f, #feb47b);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+
+        .card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            width: 350px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            font-size: 14px;
+            color: #555;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            outline: none;
+            font-size: 14px;
+        }
+
+        textarea {
+            height: 100px;
+            resize: none;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #ff7e5f;
+            box-shadow: 0 0 5px rgba(255,126,95,0.5);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #ff7e5f;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #e96b50;
+        }
+
+        .note {
+            font-size: 12px;
+            color: #888;
+            margin-top: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>💰 Place Bid</h2>
+
+    <div class="input-group">
+        <label>Bid Amount</label>
+        <input id="amount" type="number" placeholder="Enter your bid amount">
+    </div>
+
+    <div class="input-group">
+        <label>Message</label>
+        <textarea id="message" placeholder="Write your proposal..."></textarea>
+    </div>
+
+    <button onclick="placeBid()">Submit Bid</button>
+
+    <div class="note">Make sure your bid is competitive 👍</div>
+</div>
+
+<script src="js/bids.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Post Project</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            display: flex;
+            min-height: 100vh;
+            background: #f4f6f9;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 220px;
+            background: #1e293b;
+            color: white;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sidebar h2 {
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .sidebar a {
+            text-decoration: none;
+            color: #cbd5f5;
+            padding: 10px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            transition: 0.3s;
+        }
+
+        .sidebar a:hover {
+            background: #334155;
+            color: white;
+        }
+
+        /* Main Content */
+        .main {
+            flex: 1;
+            padding: 30px;
+        }
+
+        .main h2 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        /* Card Form */
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            max-width: 500px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            outline: none;
+        }
+
+        textarea {
+            height: 120px;
+            resize: none;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            border-color: #3b82f6;
+            box-shadow: 0 0 5px rgba(59,130,246,0.4);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #3b82f6;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #2563eb;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 160px;
+                padding: 15px;
+            }
+
+            .main {
+                padding: 20px;
+            }
+
+            .card {
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 576px) {
+            body {
+                flex-direction: column;
+            }
+
+            .sidebar {
+                width: 100%;
+                flex-direction: row;
+                justify-content: space-around;
+                align-items: center;
+            }
+
+            .sidebar h2 {
+                display: none;
+            }
+
+            .main {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <h2>FreelancerHub</h2>
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="projects.html">📂 Projects</a>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+    <h2>📌 Post a Project</h2>
+
+    <div class="card">
+
+        <div class="form-group">
+            <input id="title" placeholder="Project Title">
+        </div>
+
+        <div class="form-group">
+            <textarea id="description" placeholder="Project Description"></textarea>
+        </div>
+
+        <div class="form-group">
+            <input id="budget" type="number" placeholder="Budget (₹)">
+        </div>
+
+        <div class="form-group">
+            <select id="category">
+                <option>Select Category</option>
+                <option>Web Development</option>
+                <option>App Development</option>
+                <option>Design</option>
+                <option>Data Science</option>
+            </select>
+        </div>
+
+        <button onclick="postProject()">🚀 Post Project</button>
+
+    </div>
+</div>
+
+</body>
+</html>
